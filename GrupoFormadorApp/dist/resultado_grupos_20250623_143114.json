@@ -1,0 +1,447 @@
+{
+  "analise_inicial": {
+    "total_santos": 80,
+    "total_cubatao": 40,
+    "total_participantes": 120,
+    "empresas_identificadas": 3,
+    "grupos_necessarios": 9,
+    "viabilidade": "possível",
+    "observacoes": "Com 120 participantes, é possível formar 9 grupos de 5 alunos cada, atendendo as 3 empresas identificadas com a distribuição 3 alunos de Santos e 2 de Cubatão por grupo."
+  },
+  "empresas": [
+    {
+      "nome_empresa": "MetalMecânica Alfa",
+      "problema_relatado": "Estamos enfrentando problemas sérios no monitoramento da manutenção das nossas prensas hidráulicas.",
+      "analise_perfis": "Perfis com habilidades em organização de dados e automação são necessários. MBTI como ENTJ e INTJ são adequados.",
+      "grupos": [
+        {
+          "numero_global": 1,
+          "numero_empresa": 1,
+          "nome": "Grupo 1",
+          "membros": [
+            {
+              "nome": "Aldo Eduardo Romares De Souza",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENTJ-A",
+              "curso": "Técnico Em Eletroeletrônica",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Ana Karoliny Praseres Dos Santos",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENFJ-T",
+              "curso": "Técnico Em Eletroeletrônica",
+              "competencias_relevantes": "Automação"
+            },
+            {
+              "nome": "Ana Beatriz Da Silva",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTJ",
+              "curso": "Técnico De Eletroeletrônica",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Bruno Rodrigues Gomes Da Silva",
+              "instituicao": "Senai Santos",
+              "mbti": "ENFJ",
+              "curso": "Técnico De Eletroeletrônica",
+              "competencias_relevantes": "Automação"
+            },
+            {
+              "nome": "Diego Dobroca Dias",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTJ",
+              "curso": "Técnico De Eletroeletrônica",
+              "competencias_relevantes": "Organização de dados"
+            }
+          ],
+          "distribuicao_verificada": "3 Santos + 2 Cubatão",
+          "justificativa_composicao": "Os membros foram escolhidos por suas habilidades em organização de dados e automação, essenciais para resolver o problema de manutenção.",
+          "adequacao_demanda": "Este grupo pode desenvolver um sistema de monitoramento e automação para manutenção das prensas."
+        },
+        {
+          "numero_global": 2,
+          "numero_empresa": 2,
+          "nome": "Grupo 2",
+          "membros": [
+            {
+              "nome": "Gabriel Vieira Dos Santos",
+              "instituicao": "Senai Cubatão",
+              "mbti": "INTJ-A",
+              "curso": "Técnico Em Eletroeletrônica",
+              "competencias_relevantes": "Automação"
+            },
+            {
+              "nome": "Gabrielly Santos Lima",
+              "instituicao": "Senai Cubatão",
+              "mbti": "INTJ-T",
+              "curso": "Técnico Em Eletroeletrônica",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Camila Vittória Justino Nunes",
+              "instituicao": "Senai Santos",
+              "mbti": "ENFJ",
+              "curso": "Técnico De Eletroeletrônica",
+              "competencias_relevantes": "Automação"
+            },
+            {
+              "nome": "Luiz Carlos De Melo Silva",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTJ",
+              "curso": "Técnico De Eletroeletrônica",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Ricardo Bosch Soares Aparecido",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTJ",
+              "curso": "Técnico De Eletroeletrônica",
+              "competencias_relevantes": "Organização de dados"
+            }
+          ],
+          "distribuicao_verificada": "3 Santos + 2 Cubatão",
+          "justificativa_composicao": "Os membros possuem habilidades complementares em automação e organização de dados, essenciais para a solução proposta.",
+          "adequacao_demanda": "Este grupo pode criar um sistema de alerta e redistribuição de carga de trabalho para as prensas."
+        },
+        {
+          "numero_global": 3,
+          "numero_empresa": 3,
+          "nome": "Grupo 3",
+          "membros": [
+            {
+              "nome": "Lucas Victor Machado",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ESFJ-T",
+              "curso": "Técnico Em Eletroeletrônica",
+              "competencias_relevantes": "Automação"
+            },
+            {
+              "nome": "Matheus De Jesus Simões Teixeira",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENTJ",
+              "curso": "Técnico Em Eletroeletrônica",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Marcia De Oliveira Silva",
+              "instituicao": "Senai Santos",
+              "mbti": "INTJ",
+              "curso": "Técnico De Eletroeletrônica",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Miguel Gomes Dos Santos",
+              "instituicao": "Senai Santos",
+              "mbti": "INTP",
+              "curso": "Técnico De Eletroeletrônica",
+              "competencias_relevantes": "Automação"
+            },
+            {
+              "nome": "Nathaly Rebecca De Oliveira Rodrigues",
+              "instituicao": "Senai Santos",
+              "mbti": "ISTJ",
+              "curso": "Técnico De Eletroeletrônica",
+              "competencias_relevantes": "Organização de dados"
+            }
+          ],
+          "distribuicao_verificada": "3 Santos + 2 Cubatão",
+          "justificativa_composicao": "Os membros foram escolhidos por suas habilidades em automação e organização de dados, essenciais para resolver o problema de manutenção.",
+          "adequacao_demanda": "Este grupo pode desenvolver um sistema de monitoramento e automação para manutenção das prensas."
+        }
+      ]
+    },
+    {
+      "nome_empresa": "TransLogística BR",
+      "problema_relatado": "Desafio em rastrear veículos, prever atrasos e reagendar automaticamente.",
+      "analise_perfis": "Perfis com habilidades em logística e previsão são necessários. MBTI como ENTP e ESTP são adequados.",
+      "grupos": [
+        {
+          "numero_global": 4,
+          "numero_empresa": 1,
+          "nome": "Grupo 4",
+          "membros": [
+            {
+              "nome": "Carlos Henrique Sabino Martins",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENTJ-T",
+              "curso": "Cai - Mecânico De Manutenção",
+              "competencias_relevantes": "Logística"
+            },
+            {
+              "nome": "Gabriel Ribeiro Ramos Barbosa",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENTJ-A",
+              "curso": "Cai - Mecânico De Manutenção",
+              "competencias_relevantes": "Previsão"
+            },
+            {
+              "nome": "Ana Luiza Soares Alves",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTP",
+              "curso": "Técnico De Portos",
+              "competencias_relevantes": "Logística"
+            },
+            {
+              "nome": "Pedro Henrique Costa Leite",
+              "instituicao": "Senai Santos",
+              "mbti": "INTP",
+              "curso": "Cai Mecânico De Manutenção",
+              "competencias_relevantes": "Previsão"
+            },
+            {
+              "nome": "Leonardo Cordel Reis Rodrigues",
+              "instituicao": "Senai Santos",
+              "mbti": "ENFP",
+              "curso": "Cai Mecânico De Manutenção",
+              "competencias_relevantes": "Logística"
+            }
+          ],
+          "distribuicao_verificada": "3 Santos + 2 Cubatão",
+          "justificativa_composicao": "Os membros foram escolhidos por suas habilidades em logística e previsão, essenciais para resolver o problema de rastreamento e reagendamento.",
+          "adequacao_demanda": "Este grupo pode desenvolver um sistema de rastreamento e reagendamento automático para os veículos."
+        },
+        {
+          "numero_global": 5,
+          "numero_empresa": 2,
+          "nome": "Grupo 5",
+          "membros": [
+            {
+              "nome": "Erick Lucas Oliveira Santos",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENTJ-A",
+              "curso": "Cai - Caldeiraria",
+              "competencias_relevantes": "Logística"
+            },
+            {
+              "nome": "Hugo Souza De Jesus",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENTJ-A",
+              "curso": "Cai - Caldeiraria",
+              "competencias_relevantes": "Previsão"
+            },
+            {
+              "nome": "Arthur De Moura Araujo",
+              "instituicao": "Senai Santos",
+              "mbti": "ISFP-T",
+              "curso": "Técnico De Portos",
+              "competencias_relevantes": "Logística"
+            },
+            {
+              "nome": "Gabriel Almeida Dos Santos Magalhães",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTJ-A",
+              "curso": "Técnico De Portos",
+              "competencias_relevantes": "Previsão"
+            },
+            {
+              "nome": "Ingrid Moreira Da Silva",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTJ-A",
+              "curso": "Técnico De Portos",
+              "competencias_relevantes": "Logística"
+            }
+          ],
+          "distribuicao_verificada": "3 Santos + 2 Cubatão",
+          "justificativa_composicao": "Os membros possuem habilidades complementares em logística e previsão, essenciais para a solução proposta.",
+          "adequacao_demanda": "Este grupo pode criar um sistema de rastreamento e reagendamento automático para os veículos."
+        },
+        {
+          "numero_global": 6,
+          "numero_empresa": 3,
+          "nome": "Grupo 6",
+          "membros": [
+            {
+              "nome": "Matheus Barbosa Dos Santos",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENFJ-A",
+              "curso": "Cai - Caldeiraria",
+              "competencias_relevantes": "Logística"
+            },
+            {
+              "nome": "Yara Calafati Gonçalves",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENTJ-A",
+              "curso": "Cai - Caldeiraria",
+              "competencias_relevantes": "Previsão"
+            },
+            {
+              "nome": "Laura Tavares De Oliveira",
+              "instituicao": "Senai Santos",
+              "mbti": "ENFJ-T",
+              "curso": "Técnico De Portos",
+              "competencias_relevantes": "Logística"
+            },
+            {
+              "nome": "Nicoly Souza Da Silva",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTJ-A",
+              "curso": "Técnico De Portos",
+              "competencias_relevantes": "Previsão"
+            },
+            {
+              "nome": "Heloiza Dos Santos Pereira",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTP-T",
+              "curso": "Técnico De Portos",
+              "competencias_relevantes": "Logística"
+            }
+          ],
+          "distribuicao_verificada": "3 Santos + 2 Cubatão",
+          "justificativa_composicao": "Os membros foram escolhidos por suas habilidades em logística e previsão, essenciais para resolver o problema de rastreamento e reagendamento.",
+          "adequacao_demanda": "Este grupo pode desenvolver um sistema de rastreamento e reagendamento automático para os veículos."
+        }
+      ]
+    },
+    {
+      "nome_empresa": "BioVida Saúde",
+      "problema_relatado": "Dificuldades no registro consistente de exames e contato com pacientes.",
+      "analise_perfis": "Perfis com habilidades em organização de dados e automação de processos são necessários. MBTI como INFJ e INFP são adequados.",
+      "grupos": [
+        {
+          "numero_global": 7,
+          "numero_empresa": 1,
+          "nome": "Grupo 7",
+          "membros": [
+            {
+              "nome": "Erick Andrade",
+              "instituicao": "Senai Cubatão",
+              "mbti": "INTJ-T",
+              "curso": "Técnico Manut. Maq. Industriais",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Gabrielly Santos Lima",
+              "instituicao": "Senai Cubatão",
+              "mbti": "INTJ-T",
+              "curso": "Técnico Em Eletroeletrônica",
+              "competencias_relevantes": "Automação de processos"
+            },
+            {
+              "nome": "Bryan Henrique Carvalho Quadro",
+              "instituicao": "Senai Santos",
+              "mbti": "INFP-T",
+              "curso": "Técnico De Redes De Computadores",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Giovanna Pinheiro Celestino",
+              "instituicao": "Senai Santos",
+              "mbti": "INFP-T",
+              "curso": "Técnico De Portos",
+              "competencias_relevantes": "Automação de processos"
+            },
+            {
+              "nome": "Maria Eduarda Santos Viana",
+              "instituicao": "Senai Santos",
+              "mbti": "INFJ-T",
+              "curso": "Técnico De Redes De Computadores",
+              "competencias_relevantes": "Organização de dados"
+            }
+          ],
+          "distribuicao_verificada": "3 Santos + 2 Cubatão",
+          "justificativa_composicao": "Os membros foram escolhidos por suas habilidades em organização de dados e automação de processos, essenciais para resolver o problema de registro de exames.",
+          "adequacao_demanda": "Este grupo pode desenvolver um sistema de registro e automação de processos para exames."
+        },
+        {
+          "numero_global": 8,
+          "numero_empresa": 2,
+          "nome": "Grupo 8",
+          "membros": [
+            {
+              "nome": "Rodrigo Mendes Da Costa",
+              "instituicao": "Senai Cubatão",
+              "mbti": "INTJ-T",
+              "curso": "Técnico Manut. Maq. Industriais",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Thamires Silva Freire Dos Santos",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENTJ-A",
+              "curso": "Técnico Manut. Maq. Industriais",
+              "competencias_relevantes": "Automação de processos"
+            },
+            {
+              "nome": "Felipe Gonçalves Rita",
+              "instituicao": "Senai Santos",
+              "mbti": "ENFJ-A",
+              "curso": "Técnico De Redes De Computadores",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Gabriel Melo Dos Santos Dias",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTJ-T",
+              "curso": "Técnico De Redes De Computadores",
+              "competencias_relevantes": "Automação de processos"
+            },
+            {
+              "nome": "Pedro Kovalski Laraya",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTJ-A",
+              "curso": "Técnico De Redes De Computadores",
+              "competencias_relevantes": "Organização de dados"
+            }
+          ],
+          "distribuicao_verificada": "3 Santos + 2 Cubatão",
+          "justificativa_composicao": "Os membros possuem habilidades complementares em organização de dados e automação de processos, essenciais para a solução proposta.",
+          "adequacao_demanda": "Este grupo pode criar um sistema de registro e automação de processos para exames."
+        },
+        {
+          "numero_global": 9,
+          "numero_empresa": 3,
+          "nome": "Grupo 9",
+          "membros": [
+            {
+              "nome": "Nathanwillian Campos",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ESTP-T",
+              "curso": "Técnico Em Eletroeletrônica",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Yasmin Rodrigues De Oliveira Dias",
+              "instituicao": "Senai Cubatão",
+              "mbti": "ENFJ-A",
+              "curso": "Técnico Manut. Maq. Industriais",
+              "competencias_relevantes": "Automação de processos"
+            },
+            {
+              "nome": "Beatriz Basilio Custodio",
+              "instituicao": "Senai Santos",
+              "mbti": "ENFJ-T",
+              "curso": "Técnico De Redes De Computadores",
+              "competencias_relevantes": "Organização de dados"
+            },
+            {
+              "nome": "Davi Caçã Silveira",
+              "instituicao": "Senai Santos",
+              "mbti": "ENTJ-T",
+              "curso": "Técnico De Redes De Computadores",
+              "competencias_relevantes": "Automação de processos"
+            },
+            {
+              "nome": "Guilherme Roberto Da Silva Conceição",
+              "instituicao": "Senai Santos",
+              "mbti": "INTJ-A",
+              "curso": "Técnico De Redes De Computadores",
+              "competencias_relevantes": "Organização de dados"
+            }
+          ],
+          "distribuicao_verificada": "3 Santos + 2 Cubatão",
+          "justificativa_composicao": "Os membros foram escolhidos por suas habilidades em organização de dados e automação de processos, essenciais para resolver o problema de registro de exames.",
+          "adequacao_demanda": "Este grupo pode desenvolver um sistema de registro e automação de processos para exames."
+        }
+      ]
+    }
+  ],
+  "verificacao_final": {
+    "todos_grupos_5_membros": true,
+    "todos_grupos_3santos_2cubatao": true,
+    "cada_empresa_3_grupos": true,
+    "total_grupos_formados": 9,
+    "total_empresas_atendidas": 3,
+    "conformidade_geral": "APROVADO"
+  }
+}
